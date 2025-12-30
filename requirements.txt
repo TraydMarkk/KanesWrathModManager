@@ -1,0 +1,2 @@
+# KWMM - Kane's Wrath Mod Manager
+# No external dependencies required - Python 3.7+ with tkinter is all you need.
